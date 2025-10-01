@@ -1,0 +1,13 @@
+@use 'normalize-scss';
+
+// Базовые стили, переменные, миксины
+@use '_variables.scss';
+@use '_mixins.scss';
+@use '_base.scss';
+
+// Утилиты и layout
+@use '_utilities.scss';
+@use '_layout.scss';
+
+// Компоненты
+@use '_components.scss';

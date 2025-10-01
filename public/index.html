@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <!-- Метаданные и подключение стилей -->
+    <!-- TODO: сделать OG и другую meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Le Project</title>
+</head>
+
+<body>
+    
+    <!-- Шапка сайта -->
+    <header class="site-header">
+        
+        <!-- Мини блок навигации  -->
+        <div class="site-header__inner container">
+            <nav class="site-header__nav" aria-label="Main navigation">
+
+                <!-- Логотип и иконки -->
+                <a class="site-header__logo" href="/" aria-label="Le Project home page">Le Project</a>
+
+                <!-- TODO: указать конкретные иконки Font Awesome (например, fa-solid fa-phone, fa-magnifying-glass, fa-cart-shopping) -->
+                <!-- TODO: проверить доступные имена aria-label и href -->
+                <ul class="site-header__icons">
+                    <li><a href="/profile" aria-label="profile"><i class="fa fa"></i></a></li>
+                    <li><a href="/search" aria-label="search"><i class="fa fa"></i></a></li>
+                    <li><a href="/cart" aria-label="cart"><i class="fa fa"></i></a></li>
+                </ul>
+
+                <!-- Бургер меню -->
+                <button class="site-header__burger" 
+                        aria-expanded="false" 
+                        aria-controls="site-primary-nav"
+                        aria-label="Меню">
+                    
+                    <!-- TODO: иконки -->
+                    <i class="fa fa" aria-hidden="true"></i>
+                </button>
+
+                <!-- TODO: иконки -->
+                <ul id="site-primary-nav" class="site-header__nav-list">
+                    <li><a href="#" class="site-header__nav-link"></a></li>
+                    <li><a href="#" class="site-header__nav-link"></a></li>
+                    <li><a href="#" class="site-header__nav-link"></a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Основное содержание страницы -->
+    <main>
+        
+        <!-- Героическая секция со слайдером -->
+        <!-- TODO: заполнить aria-label -->
+        <section class="hero" aria-labelledby="main-title">
+            <div class="hero__inner container">
+                
+                <!-- список слайдов для слайдера -->
+                <!-- TODO: разобраться с aria-controls -->
+                <div class="hero__slideset" role="region" aria-roledescription="slideset">
+                    <ul class="slideset__slides" role="list">
+                        <li class="slideset_slide" data-index="1" aria-label="Пример работы №1" aria-hidden="false">
+                            
+                            <!-- TODO: src и alt -->
+                            <img src="" alt="" class="slideset_img">
+                            <img src="" alt="" class="slideset_img">
+                        </li>
+                        <li class="slideset_slide" data-index="2" aria-label="Пример работы №2" aria-hidden="true">
+                            
+                            <!-- TODO: src и alt -->
+                            <img src="" alt="" class="slideset_img">
+                            <img src="" alt="" class="slideset_img">
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hero__center">
+                    <h1 class="hero__title" id="main-title">PREMIER MANUFACTURER OF SUSTAINABLE MODULAR BATHROOM SYSTEMS AND
+                        ARCHITECTURAL HARDWARE SOLUTIONS</h1>
+
+                    <div class="circle-download">
+                        <!-- SVG с текстом по кругу -->
+                        <!-- TODO: определить path с id="circlePath" через <defs><path id="circlePath" ... /></defs> -->
+                        <svg viewBox="0 0 200 200" class="circle-text" aria-hidden="true">
+                            <textPath href="#circlePath" startOffset="0%">
+                                OUR NEW CATALOG IS AVAILBLE TO DOWNLOAD
+                            </textPath>
+                        </svg>
+                        
+                        <!-- Кнопка скачивания -->
+                        <!-- TODO: убедиться в корректности пути к файлу и наличии атрибутов типа/размера при необходимости -->
+                        <a href="/files/catalog.pdf" download class="circle-button">
+                            Here
+                        </a>
+                    </div>
+
+                    <!-- управления слайдером -->
+                    <div class="hero__controls">
+                        <button class="hero__control" type="button" data-action="prev"
+                            aria-controls="hero-slideset">Prev</button>
+                        <button class="hero__control" type="button" data-action="next"
+                            aria-controls="hero-slideset">Next</button>
+                    </div>
+                </div>
+
+                <!-- Область для объявления скринридерами -->
+                <div id="hero-announcer" class="hero__announcer" aria-live="polite" aria-atomic="true"></div>
+            </div>
+        </section>
+
+        <!-- Декоративный разделитель, скрыт от скринридеров -->
+        <section class="divider" aria-hidden="true">
+            <div class="marquee">
+                <span>PERFORMANCE AND PRESTIGE PERFORMANCE AND PRESTIGE PERFORMANCE AND PRESTIGE</span>
+            </div>
+        </section>
+
+        <!-- Информационная секция -->
+        <section class="info-section">
+            <div class="info-section__inner container">
+                <div class="info-section__col info-section__col--text">
+                    <h2 id="info-title" class="info-section__title">We emphasize better body and mind harmony through
+                        innovative design solutions.</h2>
+
+                    <p class="info-section__lead">Our design vision is driven by today's need for highly customizable
+                        products with refined aesthetic, material experimentation and funcional intelligence. Le
+                        Project's designs are oriented toward simplicity with a creative edge. Our product offer is for
+                        either Commerial and Residential markers, internationally.</p>
+                    <button class="lead__expender" type="button" aria-controls="more" aria-expanded="false">READ
+                        MORE</button>
+                </div>
+                <div class="info-section__col info-section__col--media" role="group" aria-label="Product photo"></div>
+            </div>
+        </section>
+
+        <!-- секция с преймуществами -->
+        <section class="feature-section" aria-label="Почему выбирают нас">
+            <ul class="feature-list">
+                <li class="feature">
+                    <div class="feature__circle" role="group" aria-label="15 Year Warranty"><span
+                            class="feature__title">15 Year Warranty</span></div>
+                </li>
+                <li class="feature">
+                    <div class="feature__circle" role="group" aria-label="808 Happy Clients"><span
+                            class="feature__title">808 Happy Clients</span></div>
+                </li>
+                <li class="feature">
+                    <div class="feature__circle" role="group" aria-label="Made in USA"><span class="feature__title">Made
+                            in USA</span></div>
+                </li>
+                <li class="feature">
+                    <div class="feature__circle" role="group" aria-label="90 Days Returns"><span
+                            class="feature__title">90 Days Returns</span></div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- секция с проектами -->
+        <section class="projects-section">
+            <div class="projects__inner container">
+                <h2 id="commercial-projects-title" class="projects__title">COMMERCIAL PROJECTS</h2>
+                <ul class="projects__list">
+                    <li class="project" data-project-id="scared-herat" role="listitem">
+                        <a class="project__link" href="">
+                            <h3 class="project__name">SCARED HEART UNIVERSITY</h3>
+                            <p class="project__location">5151 Park Ave, Fairfield, CT 06625</p>
+                        </a>
+                    </li>
+                    <li class="project" data-project-id="tribeca-penthouse" role="listitem">
+                        <a class="project__link" href="">
+                            <h3 class="project__name">TRIBECA PENTHOUSE</h3>
+                            <p class="project__location">270 Broadway, New York, NY 10007. Architect firm: Steven Harris
+                                Architects</p>
+                        </a>
+                    </li>
+                    <li class="project" data-project-id="embry-riddle" role="listitem">
+                        <a class="project__link" href="">
+                            <h3 class="project__name">EMBRY RIDDLE AERONAUTICAL UNIVERSITY</h3>
+                            <p class="project__location">600 S Clyde Morris Blvd, Daytona Beach, FL 32114</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- футер сайта -->
+    <footer class="site-footer">
+        <div class="site-footer__inner container">
+            <section class="site-footer__col footer__contact" aria-labelledby="contact-title">
+
+                <!-- контакты -->
+                <h3 class="footer__title" id="contact-title">Contact</h3>
+                <address class="footer__address">
+                    <a class="footer__link" href="mailto:swaggins@bk.com">swaggins@bk.com</a>
+                    <a class="footer__link" href="tel:79876543210">+7 (987) 654-32-10</a>
+                </address>
+                <ul class="footer__social-list">
+
+                    <!-- соц-сети -->
+                    <!-- TODO: иконки -->
+                    <li class="footer__social-item"><a class="footer__social-link" href="#" aria-label="Facebook"></a></li>
+                    <li class="footer__social-item"><a class="footer__social-link" href="#" aria-label="Instagram"></a></li>
+                    <li class="footer__social-item"><a class="footer__social-link" href="#" aria-label="Pinterest"></a></li>
+                </ul>
+            </section>
+            <section class="site-footer__col footer__newsletter" aria-labelledby="footer-newsletter">
+                
+                <!-- новостне оповещение -->
+                <h3 class="footer__title" id="footer-newsletter">Newsletter</h3>
+                <form class="footer__form newsletter-form" action="#" method="post" aria-label="Subscribe newsletter">
+                    <label class="newsletter-form__label" for="newsletter-email"></label>
+                    <input class="newsletter-form__input" type="email" id="newsletter-email" name="email" required autocomplete="email">
+                    <button class="newsletter-form__button" type="submit"></button>
+                </form>
+                <p class="footer__desc">
+                    Join our mailing list and receive new product releases and special offers
+                </p>
+            </section>
+
+            <!-- доки и тп -->
+            <nav class="site-footer__col footer__nav" aria-labelledby="footer-support">
+                <h2 class="footer__title" id="footer-support">Terms And Support</h2>
+                <ul class="footer__nav-list">
+                    <li class="footer__nav-item"><a class="footer__nav-link" href="#"></a></li>
+                    <li class="footer__nav-item"><a class="footer__nav-link" href="#"></a></li>
+                    <li class="footer__nav-item"><a class="footer__nav-link" href="#"></a></li>
+                    <li class="footer__nav-item"><a class="footer__nav-link" href="#"></a></li>
+                    <li class="footer__nav-item"><a class="footer__nav-link" href="#"></a></li>
+                    <li class="footer__nav-item"><a class="footer__nav-link" href="#"></a></li>
+                </ul>
+            </nav>
+        </div>
+        <!-- копирайт -->
+        <div class="site-footer__bottom">
+            <small>&copy; 2025 Le Project</small>
+        </div>
+    </footer>
+</body>
+
+</html>
